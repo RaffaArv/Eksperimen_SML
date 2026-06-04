@@ -46,7 +46,7 @@ def run_preprocessing(input_path, output_dir):
 if __name__ == "__main__":
     # Karena script ini ada di dalam folder 'preprocessing', 
     # kita arahkan input path mundur satu folder ('../') ke tempat file mentah berada
-    input_file = 'D:\Pijak\Submission\Eksperimen_SML_Raffa\Telco_churn.csv'
+    input_file = 'Telco_churn.csv'
     output_folder = 'Telcochurn_preprocessing'
     
     run_preprocessing(input_file, output_folder)
